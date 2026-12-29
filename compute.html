@@ -53,7 +53,7 @@
         </div>
       </details>
       <a href="sources.html">数据来源</a>
-      <span class="nav__badge"><i></i>数据截至 2026.12.15</span>
+      <span class="nav__badge"><i></i>数据截至 2026.12.28</span>
     </nav>
   </div>
 </header>
@@ -69,7 +69,7 @@
         数据中心的用电量被估算到 485 TWh。芯片仍然紧缺，但真正决定扩张速度的，越来越是并网、变压器与电力合同。
       </p>
       <div class="pill-row" style="margin:-20px 0 36px">
-        <span class="chip chip--blue">数据截至 2026.12.15</span>
+        <span class="chip chip--blue">数据截至 2026.12.28</span>
         <span class="chip">资本开支</span>
         <span class="chip">芯片产能</span>
         <span class="chip">电力约束</span>
@@ -195,7 +195,7 @@
         </article>
         <article class="card reveal" data-delay="1" style="background:#161b24;border-color:#252c3a;color:#e8e6df">
           <h3 style="color:#fff">台积电的产能约束</h3>
-          <p style="color:#a6adba">2026 年资本支出从 520—560 亿美元上调至 600—640 亿美元，全年美元营收增速指引略高于 40%。新建晶圆厂需要 2—3 年，供应紧张预计至少延续到 2027 年。</p>
+          <p style="color:#a6adba">2026 年资本支出从 520—560 亿美元上调至 600—640 亿美元，全年美元营收增速指引略高于 40%。新建晶圆厂需要 2—3 年，供应紧张预计至少延续到 2027 年。12 月 21 日据《工商时报》报道，NVIDIA 等大客户已要求台积电评估 3D DRAM 生产可行性，由前美光台湾董事长、现任先进封装副总裁 K.C. Hsu 主导<a class="fn" href="sources.html#src-276" title="来源 276">[276]</a>；Epoch AI 估算 NVIDIA AI 芯片已占用全球 EUV 产能的 6—9%，较 2023 年约 1% 大幅上升<a class="fn" href="sources.html#src-277" title="来源 277">[277]</a>。</p>
           <p class="small mt-8" style="color:#8c94a3">关键词：2nm · CoWoS · 先进封装 · 产能爬坡</p>
         </article>
         <article class="card reveal" style="background:#161b24;border-color:#252c3a;color:#e8e6df">
@@ -326,9 +326,25 @@
       </div>
       <p class="small mt-16">存量机组重启交付最快，新建 SMR 规模更大但首堆风险高；SMR 单模块通常不超过 300MW，最早 2030 年前后投运。</p>
 
+      <h3 class="mt-40 reveal" style="margin-bottom:16px">12 月下旬：电力约束的三条新证据</h3>
+      <div class="grid-3">
+        <div class="card reveal">
+          <h3>PJM 容量缺口 16.3GW</h3>
+          <p>12 月 22 日，美国最大电网 PJM 的 2029/30 交付年容量拍卖较可靠性要求短缺 16,313MW，约等于 16 座公用事业级核电机组的装机，系统在最紧张时段可能无法保障供电。<a class="fn" href="sources.html#src-258" title="来源 258">[258]</a></p>
+        </div>
+        <div class="card reveal" data-delay="1">
+          <h3>内蒙古 34GW 受制于变电站</h3>
+          <p>内蒙古拥有约 300GW 装机并外送 40% 电力，但 34GW 数据中心建设中，接入单个园区的变电站配套滞后，2027 年可能成为最难的一年。<a class="fn" href="sources.html#src-259" title="来源 259">[259]</a></p>
+        </div>
+        <div class="card reveal" data-delay="2">
+          <h3>软银暂停 SB Energy IPO</h3>
+          <p>12 月 24 日据 Bloomberg 报道，软银已暂停美国数据中心与电力子公司 SB Energy 的上市计划；该公司正主导为 OpenAI 供电的俄亥俄大型数据中心项目。<a class="fn" href="sources.html#src-266" title="来源 266">[266]</a></p>
+        </div>
+      </div>
+
       <div class="note reveal mt-24">
         <span class="note__ico">!</span>
-        <div><b>选址新逻辑：</b>先找电，再找地，最后才谈房价。对训练集群而言，电力可得性与电价稳定性，正在超过网络时延成为第一约束。</div>
+        <div><b>选址新逻辑：</b>先找电，再找地，最后才谈房价。对训练集群而言，电力可得性与电价稳定性，正在超过网络时延成为第一约束。据 NYT 12 月 23 日报道，SpaceX 2027 年 NVIDIA 芯片采购规模或达 2500 亿美元，约占 NVIDIA 当年预计 7000 亿美元年销售额的 36%<a class="fn" href="sources.html#src-260" title="来源 260">[260]</a>。</div>
       </div>
     </div>
   </section>
@@ -390,6 +406,10 @@
         </table>
       </div>
       <p class="small mt-16">纸面算力不等于有效算力：集群互联、HBM 带宽、软件栈成熟度与利用率，决定实际训练吞吐。部分厂商未公开完整规格，以官方文档为准。</p>
+      <div class="note reveal mt-16">
+        <span class="note__ico">i</span>
+        <div><b>新玩家：</b>成立仅一年的杭州微珩启元于 12 月 28 日披露连续完成 Pre-A 与 Pre-A+ 轮融资，总额达数亿元人民币，投资方包括存储供应商旗下 CVC、元璟资本与商汤国香资本，资金将用于「扶光」平台下 C100、L200 推理芯片量产与超节点研发。<a class="fn" href="sources.html#src-272" title="来源 272">[272]</a></div>
+      </div>
 
       <h3 class="mt-40 reveal" style="margin-bottom:16px">绿色算力：政策给出的硬门槛</h3>
       <div class="grid-3">
@@ -538,8 +558,8 @@
           <li><a href="sources.html#method">口径与说明</a></li>
           <li><a href="sources.html#formulas">本站推算公式</a></li>
           <li><a href="changelog.html">更新日志</a></li>
-          <li>数据截至 2026 年 12 月 15 日</li>
-          <li>页面复核 2026 年 12 月 18 日</li>
+          <li>数据截至 2026 年 12 月 28 日</li>
+          <li>页面复核 2026 年 12 月 29 日</li>
         </ul>
       </div>
     </div>

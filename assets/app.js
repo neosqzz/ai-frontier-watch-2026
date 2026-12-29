@@ -58,8 +58,11 @@
   if (calcIn && calcOut && calcBody) {
     var CALC_MODELS = [
       { name: "Claude Fable 5.2", input: 10, output: 50 },
+      { name: "Claude Opus 5.6", input: 4, output: 20 },
+      { name: "Claude Sonnet 5.6", input: 2, output: 10 },
       { name: "GPT-6.3 Astra", input: 8, output: 40 },
       { name: "Gemini 4 Pro", input: 1.25, output: 10 },
+      { name: "Gemini Helium", input: 1.50, output: 7.50 },
       { name: "Grok 4.7", input: 2, output: 6 },
       { name: "DeepSeek-V4.1-Flash", input: 0.27, output: 1.10 },
       { name: "Qwen3.8-Max", input: 1.20, output: 6 },
